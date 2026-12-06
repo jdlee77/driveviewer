@@ -4,6 +4,18 @@ Drive Test Viewer: one self-contained web page for looking at Signal Probe drive
 
 Drives are opened from your own computer with **Open drive files** (or by dropping drive ZIPs on the page) and never leave it. The only thing the page fetches from the internet is the U.S. Geological Survey's background map.
 
+## Try it with sample data
+
+[`sample/SAMPLE-Oregon-Interstates.zip`](sample/SAMPLE-Oregon-Interstates.zip) holds 36 made-up drives (about 29 hours) along Oregon's Interstates for T-Mobile, Verizon and AT&T. **The roads are real; the signal is invented.** It is not real coverage: don't quote it or mix it with real drives.
+
+1. Download the ZIP (open it here, then **Download raw file**). Don't unzip it.
+2. In the viewer, choose **Open drive files** and pick it.
+3. Choose **Hex map** and a carrier. Reading every drive takes about a minute the first time.
+
+The roads come from the U.S. DOT National Highway Planning Network (public domain). More in [`sample/README-SAMPLE-DATA.txt`](sample/README-SAMPLE-DATA.txt).
+
+## About this build
+
 | | |
 |---|---|
 | Version | 0.9.1 |
