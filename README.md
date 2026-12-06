@@ -6,7 +6,7 @@ Drives are opened from your own computer with **Open drive files** (or by droppi
 
 ## Try it with sample data
 
-[`sample/SAMPLE-Oregon-Interstates.zip`](sample/SAMPLE-Oregon-Interstates.zip) holds 36 made-up drives (about 29 hours) along Oregon's Interstates for T-Mobile, Verizon and AT&T. **The roads are real; the signal is invented.** It is not real coverage: don't quote it or mix it with real drives.
+[`sample/SAMPLE-Interstates.zip`](sample/SAMPLE-Interstates.zip) holds 36 made-up drives (about 29 hours) along real Interstates for T-Mobile, Verizon and AT&T. **The roads are real; the signal is invented.** It is not real coverage: don't quote it or mix it with real drives.
 
 1. Download the ZIP (open it here, then **Download raw file**). Don't unzip it.
 2. In the viewer, choose **Open drive files** and pick it.
@@ -18,7 +18,7 @@ The roads come from the U.S. DOT National Highway Planning Network (public domai
 
 | | |
 |---|---|
-| Version | 0.9.1 |
+| Version | 0.9.2 |
 | Built | Dec 6, 2026, in the Signal Probe project |
 
 The page is built in the Signal Probe project and copied here as it is. To update it, replace `index.html` with a newer build and update the table above.
