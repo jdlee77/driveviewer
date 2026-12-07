@@ -18,8 +18,8 @@ The roads come from the U.S. DOT National Highway Planning Network (public domai
 
 | | |
 |---|---|
-| Version | 0.9.2 |
-| Built | Dec 6, 2026, in the Signal Probe project |
+| Version | 0.9.3 |
+| Built | Dec 7, 2026, in the Signal Probe project |
 
 The page is built in the Signal Probe project and copied here as it is. To update it, replace `index.html` with a newer build and update the table above.
 
