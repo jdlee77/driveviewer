@@ -2,7 +2,7 @@
 
 Drive Test Viewer: one self-contained web page for looking at Signal Probe drive files. Open it at [jdlee77.github.io/driveviewer](https://jdlee77.github.io/driveviewer/), or download `index.html` and double-click it to open it in Edge or Chrome. There is nothing to install.
 
-Drives are opened from your own computer with **Open drive files** (or by dropping drive ZIPs on the page) and never leave it. The only thing the page fetches from the internet is the U.S. Geological Survey's background map.
+Drives are opened from your own computer with **Open Drive Library folder** or **Open drive files** (or by dropping drive ZIPs on the page) and never leave it. The only thing the page fetches from the internet is the U.S. Geological Survey's background map.
 
 ## Try it with sample data
 
@@ -18,8 +18,8 @@ The roads come from the U.S. DOT National Highway Planning Network (public domai
 
 | | |
 |---|---|
-| Version | 0.9.3 |
-| Built | Dec 7, 2026, in the Signal Probe project |
+| Version | 0.11.1 |
+| Built | Dec 10, 2026, in the Signal Probe project |
 
 The page is built in the Signal Probe project and copied here as it is. To update it, replace `index.html` with a newer build and update the table above.
 
